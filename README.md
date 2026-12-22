@@ -12,7 +12,7 @@
 ### 🛰️ About
 
 Third-year ECE student at BIT Sindri and Research Project Intern at the **Drone Electronics Laboratory, IIT (ISM) Dhanbad**.
-I build and fly multirotors and a fixed-wing VTOL, find crash causes in flight logs, and port and test flight-control firmware in C on STM32 boards.
+I build and fly multirotors and a fixed-wing VTOL, and find crash causes in flight logs.
 
 ### 🚁 Projects
 
@@ -20,7 +20,6 @@ I build and fly multirotors and a fixed-wing VTOL, find crash causes in flight l
 |---|---|
 | **Flight-log analysis** | 12 ArduCopter logs reviewed; payload-test crash root-caused (roll 47°, pitch −38°, vibration ~42 vs ≤21 m/s² baseline). |
 | **Multirotor builds and flight testing** | Quad, hexa, octa, 5-inch and micro FPV built and flown; missions, geofence and failsafes in Mission Planner. |
-| **Flight-control firmware on STM32** · *in progress* | RTOS-based firmware in C ported to STM32F411 (MPU6050, BMP388); SITL passed 11/11 checks. Not flown on hardware yet. |
 | **Fixed-wing hybrid VTOL** | Built from scratch in a 3-member team: propulsion sizing from datasheets, 3D-printed parts, integration and flight tests. |
 | **Vision-based precision landing** | Nested ArUco markers (0.2–15 m) with ROS 2 nodes over MAVROS; tested in Gazebo. |
 
@@ -38,7 +37,7 @@ When something is new: basics from one good source, take a working example apart
 | Area | Tools |
 |---|---|
 | UAV systems | ArduPilot, PX4, Pixhawk 6C, Cube Orange, MAVLink, MAVROS, Mission Planner, QGroundControl, Herelink |
-| Embedded | Embedded C, STM32 (F411, F427), UART, I2C, SBUS, CAN, Raspberry Pi 4/5, Jetson Orin Nano |
+| Embedded | UART, I2C, SBUS, CAN, Raspberry Pi 4/5, Jetson Orin Nano |
 | Software | Python, C++ (basic), Bash, ROS 2 (Humble, Jazzy), Cartographer SLAM, OpenCV, Fast DDS |
 | Testing | Flight testing, DataFlash log analysis, Gazebo, PX4 SITL, ArduPilot SITL |
 | Tools | Linux (Ubuntu), systemd, Git, Docker, NumPy, Matplotlib, LaTeX |
